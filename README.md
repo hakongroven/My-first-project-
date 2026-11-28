@@ -19,3 +19,9 @@ Enkleste måte å få den på mobilen: slå på **GitHub Pages** for repoet
 
 > Dataene ligger kun i nettleseren på den ene enheten. Bruk «Last ned kopi» innimellom
 > hvis du vil være sikker på at ingenting blir borte.
+
+---
+
+## 🎬 Produktfilm-generator
+I mappen [`selskapsanimasjon/`](selskapsanimasjon/) ligger en egen side som lager en animert film med tekst
+og musikk om et selskaps hovedprodukt. Med GitHub Pages på blir den tilgjengelig på `…/selskapsanimasjon/`.
